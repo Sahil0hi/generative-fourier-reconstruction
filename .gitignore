@@ -17,5 +17,27 @@
 !/outputs/stage1/20261017T194144_806900Z/summary.json
 !/Paper_1_and_Stage_1_Guide.docx 
 
+# Stage 4 source and notebook example.
+!/stage_4/
+!/stage_4/USAGE.md
+!/stage_4/check_operators.py
+!/stage_4/common.py
+!/stage_4/evaluate.py
+!/stage_4/lesion.py
+!/stage_4/reconstruct.py
+!/stage_4/score_model.py
+!/stage_4/train_score.py
+!/stage_4/notebooks/
+!/stage_4/notebooks/paired_lesion.ipynb
+!/stage_4/example/
+!/stage_4/example/controls_by_seed.csv
+!/stage_4/example/inserted_by_seed.csv
+!/stage_4/example/manifest.json
+!/stage_4/example/prediction.json
+!/stage_4/example/references.npz
+!/stage_4/example/seed_42.npz
+!/stage_4/example/seed_43.npz
+!/stage_4/example/seed_44.npz
+
 # Local Codex workspace; finished files are copied up manually.
 /stuff/
