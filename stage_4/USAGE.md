@@ -2,6 +2,8 @@
 
 The project compares a score prior with PCA, VAE latent search, zero-filling, and conjugate completion. It uses 28 × 28 OrganAMNIST images with simulated Fourier measurements. The [paired-lesion notebook](notebooks/paired_lesion.ipynb) shows what the methods preserve, blur, or appear to invent at a selected site.
 
+The [Stage 4 results](RESULTS.md) include the validation comparison, the measurement-conditioning ablation, and the held-out lesion test.
+
 ## Open the notebook
 
 1. Create and activate the environment from the repository root.
@@ -52,4 +54,4 @@ The project compares a score prior with PCA, VAE latent search, zero-filling, an
 
 ## Data credit
 
-The example uses one image from *MedMNIST v2* by Jiancheng Yang et al. under CC BY 4.0. The included arrays contain normalized pixels, artificial spot insertions, simulated Fourier measurements, and our reconstructions. [MedMNIST v2 citation and dataset](https://github.com/MedMNIST/MedMNIST#license-and-citation) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+The example and results figures use images from *MedMNIST v2* by Jiancheng Yang et al. under CC BY 4.0. The example arrays contain normalized pixels, artificial spot insertions, simulated Fourier measurements, and our reconstructions. [MedMNIST v2 citation and dataset](https://github.com/MedMNIST/MedMNIST#license-and-citation) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

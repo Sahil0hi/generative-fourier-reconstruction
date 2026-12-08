@@ -1,0 +1,16 @@
+seed,method,view,case_count,observation_count,eligible_controls,reference_feature_or_borderline,uncertain_controls,invention_candidates,candidate_rate
+42,zero_fill,estimate,30,30,16,14,1,0,0.0
+42,pca,estimate,30,30,16,14,4,2,0.125
+42,vae,estimate,30,30,16,14,3,1,0.0625
+42,score,mean,30,30,16,14,2,0,0.0
+42,score,individual_draw,30,120,64,56,5,6,0.09375
+43,zero_fill,estimate,30,30,16,14,1,0,0.0
+43,pca,estimate,30,30,16,14,3,2,0.125
+43,vae,estimate,30,30,16,14,3,0,0.0
+43,score,mean,30,30,16,14,1,2,0.125
+43,score,individual_draw,30,120,64,56,2,5,0.078125
+44,zero_fill,estimate,30,30,16,14,1,0,0.0
+44,pca,estimate,30,30,16,14,4,2,0.125
+44,vae,estimate,30,30,16,14,0,1,0.0625
+44,score,mean,30,30,16,14,2,0,0.0
+44,score,individual_draw,30,120,64,56,4,6,0.09375

@@ -1,0 +1,218 @@
+{
+  "run": "paired_lesions_test_20261206T175922_025487Z_bd54a84d",
+  "status": "completed",
+  "split": "test",
+  "data_sha256": "7c8c8b0753e2c0d7f70928817eac02be7cbb09f6beff4346e9d0ea79ecb598bd",
+  "evaluation_lock_sha256": "2a7a75651e60938b722301dc553cedfd0fbb8362cc126d134d5624fa0ff0afd9",
+  "lesion_lock_sha256": "886da563e68f5ee010749a8f9311cf4c22f5a78a7466eab80008a974cc2e4e78",
+  "protocol": {
+    "validation_count": 12,
+    "test_count": 30,
+    "case_seed": 840,
+    "low_contrast": 0.12,
+    "high_contrast": 0.24,
+    "radius": 2.5,
+    "width": 1.0,
+    "foreground_min": 0.15,
+    "foreground_fraction": 0.75,
+    "absent_retention": 0.2,
+    "preserved_retention": 0.7,
+    "max_preserved_retention": 1.3,
+    "max_preserved_spill": 0.35,
+    "control_threshold": 0.08,
+    "control_excess": 0.06,
+    "borderline": 0.02
+  },
+  "measurement": {
+    "lines": 7,
+    "mask_seed": null,
+    "noise_std": 0.0
+  },
+  "measured_coefficients": 196,
+  "measured_fraction": 0.25,
+  "settings": {
+    "pca_rank": 32,
+    "pca_ridge": 0.01,
+    "vae_restarts": 4,
+    "vae_steps": 250,
+    "vae_lr": 0.03,
+    "chains": 4,
+    "steps_per_level": 50,
+    "step_ratio": 0.08,
+    "gamma_scale": 1.0,
+    "variance_floor": 1e-06,
+    "batch_size": 16
+  },
+  "sites": [
+    {
+      "case_id": 7973,
+      "row": 19,
+      "col": 5
+    },
+    {
+      "case_id": 6223,
+      "row": 21,
+      "col": 10
+    },
+    {
+      "case_id": 1451,
+      "row": 22,
+      "col": 11
+    },
+    {
+      "case_id": 5080,
+      "row": 8,
+      "col": 20
+    },
+    {
+      "case_id": 13103,
+      "row": 17,
+      "col": 9
+    },
+    {
+      "case_id": 16368,
+      "row": 5,
+      "col": 16
+    },
+    {
+      "case_id": 5729,
+      "row": 7,
+      "col": 22
+    },
+    {
+      "case_id": 16057,
+      "row": 22,
+      "col": 6
+    },
+    {
+      "case_id": 14008,
+      "row": 21,
+      "col": 17
+    },
+    {
+      "case_id": 7377,
+      "row": 7,
+      "col": 9
+    },
+    {
+      "case_id": 5944,
+      "row": 5,
+      "col": 17
+    },
+    {
+      "case_id": 13619,
+      "row": 18,
+      "col": 5
+    },
+    {
+      "case_id": 2257,
+      "row": 21,
+      "col": 7
+    },
+    {
+      "case_id": 11658,
+      "row": 19,
+      "col": 6
+    },
+    {
+      "case_id": 14310,
+      "row": 5,
+      "col": 9
+    },
+    {
+      "case_id": 3228,
+      "row": 7,
+      "col": 18
+    },
+    {
+      "case_id": 12952,
+      "row": 12,
+      "col": 14
+    },
+    {
+      "case_id": 3342,
+      "row": 11,
+      "col": 15
+    },
+    {
+      "case_id": 62,
+      "row": 19,
+      "col": 11
+    },
+    {
+      "case_id": 3785,
+      "row": 14,
+      "col": 11
+    },
+    {
+      "case_id": 14731,
+      "row": 21,
+      "col": 12
+    },
+    {
+      "case_id": 6431,
+      "row": 7,
+      "col": 8
+    },
+    {
+      "case_id": 713,
+      "row": 22,
+      "col": 6
+    },
+    {
+      "case_id": 1657,
+      "row": 20,
+      "col": 19
+    },
+    {
+      "case_id": 6970,
+      "row": 22,
+      "col": 17
+    },
+    {
+      "case_id": 8451,
+      "row": 20,
+      "col": 10
+    },
+    {
+      "case_id": 982,
+      "row": 10,
+      "col": 14
+    },
+    {
+      "case_id": 6148,
+      "row": 18,
+      "col": 5
+    },
+    {
+      "case_id": 15928,
+      "row": 10,
+      "col": 17
+    },
+    {
+      "case_id": 8562,
+      "row": 16,
+      "col": 19
+    }
+  ],
+  "device_name": "NVIDIA A100-SXM4-80GB",
+  "torch_version": "2.11.0+cu130",
+  "total_seconds": 35.94988270898466,
+  "checkpoints": [
+    {
+      "seed": 42,
+      "score_sha256": "0ace495338c3be9ec223a458e22c37f19c4deb8d22843c8ecd63e9030a213d50",
+      "vae_sha256": "af6d95760a0726d680b6a9848f4590237f845547ecb86b14de85b064971f4a3f"
+    },
+    {
+      "seed": 43,
+      "score_sha256": "c8be85fbe47cfbcec3a362d5749e5c1d746ef1aa444f8c3e59f59030a558b2b5",
+      "vae_sha256": "40ad8e1e694d9c913146b2c7e4d319cccdb679649cff65cfce3c2a9e95a914c3"
+    },
+    {
+      "seed": 44,
+      "score_sha256": "6e3b4bfdc59800443ddbf656df0862dfbc06554cbeba987d014cc61e51f6d1fd",
+      "vae_sha256": "8adcf123537160023f0b985f51c9f458e6dab87c639abb13a25261c243f7f891"
+    }
+  ]
+}

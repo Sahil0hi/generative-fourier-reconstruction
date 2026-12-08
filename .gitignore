@@ -39,5 +39,22 @@
 !/stage_4/example/seed_43.npz
 !/stage_4/example/seed_44.npz
 
+# Stage 4 reviewed result tables, figures, and run settings.
+!/stage_4/RESULTS.md
+!/stage_4/results/
+!/stage_4/results/validation/
+!/stage_4/results/validation/comparison_seed42.png
+!/stage_4/results/validation/metadata.json
+!/stage_4/results/validation/summary.csv
+!/stage_4/results/lesion_test/
+!/stage_4/results/lesion_test/control_cases.csv
+!/stage_4/results/lesion_test/controls_by_seed.csv
+!/stage_4/results/lesion_test/inserted_by_seed.csv
+!/stage_4/results/lesion_test/inserted_cases.csv
+!/stage_4/results/lesion_test/metadata.json
+!/stage_4/results/lesion_test/paired_crops_seed_42.png
+!/stage_4/results/lesion_test/prediction.json
+!/stage_4/results/lesion_test/timing.csv
+
 # Local Codex workspace; finished files are copied up manually.
 /stuff/

@@ -1,0 +1,8 @@
+{
+  "prediction": "The score sample mean preserves more low-contrast spots than the VAE",
+  "comparison": "Mean preservation rate across matched seeds",
+  "score_preservation_rate": 0.15555555555555556,
+  "vae_preservation_rate": 0.0,
+  "score_minus_vae_percentage_points": 15.555555555555555,
+  "prediction_held": true
+}
